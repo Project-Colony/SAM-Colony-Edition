@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.8.5](https://github.com/Project-Colony/SAM-Colony-Edition/compare/v0.8.4...v0.8.5) (2026-12-18)
+
+
+### Fixes
+
+* **deps:** bump jiff-core from 1.1.0 to 1.1.1 in /src-tauri ([#73](https://github.com/Project-Colony/SAM-Colony-Edition/issues/73)) ([396afdd](https://github.com/Project-Colony/SAM-Colony-Edition/commit/396afddcdbf3a29595983d85ae7c5c6fca3235f8))
+* **deps:** bump the cargo-minor group across 1 directory with 29 updates ([#76](https://github.com/Project-Colony/SAM-Colony-Edition/issues/76)) ([5a5552a](https://github.com/Project-Colony/SAM-Colony-Edition/commit/5a5552a9c080aa0bf19ecc0b4d25901101060228))
+* **deps:** bump the npm-minor group with 20 updates ([#71](https://github.com/Project-Colony/SAM-Colony-Edition/issues/71)) ([496ee71](https://github.com/Project-Colony/SAM-Colony-Edition/commit/496ee710a2c439e453e94783bc98776e54d9eb00))
+
 ## [0.8.4](https://github.com/Project-Colony/SAM-Colony-Edition/compare/v0.8.3...v0.8.4) (2026-12-12)
 
 
