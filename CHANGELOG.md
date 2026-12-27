@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.8.6](https://github.com/Project-Colony/SAM-Colony-Edition/compare/v0.8.5...v0.8.6) (2026-12-25)
+
+
+### Fixes
+
+* **deps:** bump the cargo-minor group in /src-tauri with 29 updates ([#80](https://github.com/Project-Colony/SAM-Colony-Edition/issues/80)) ([3fafd59](https://github.com/Project-Colony/SAM-Colony-Edition/commit/3fafd597fdf0075e4f8447dce0f3bbe58de1bbb3))
+* **deps:** bump the npm-minor group with 36 updates ([#79](https://github.com/Project-Colony/SAM-Colony-Edition/issues/79)) ([4f69b60](https://github.com/Project-Colony/SAM-Colony-Edition/commit/4f69b60307546d7fd9a8ae84110868974d918e41))
+* **deps:** bump windows-sys from 0.61.2 to 0.101.0 in /src-tauri ([#69](https://github.com/Project-Colony/SAM-Colony-Edition/issues/69)) ([ebaebd8](https://github.com/Project-Colony/SAM-Colony-Edition/commit/ebaebd80b4eb91e62e82618da5bab5c9e8065c81))
+
 ## [0.8.5](https://github.com/Project-Colony/SAM-Colony-Edition/compare/v0.8.4...v0.8.5) (2026-12-18)
 
 
