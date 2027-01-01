@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.8.7](https://github.com/Project-Colony/SAM-Colony-Edition/compare/v0.8.6...v0.8.7) (2027-01-01)
+
+
+### Fixes
+
+* **deps:** bump smallvec from 1.16.6 to 1.16.8 in /src-tauri ([#86](https://github.com/Project-Colony/SAM-Colony-Edition/issues/86)) ([daa910e](https://github.com/Project-Colony/SAM-Colony-Edition/commit/daa910e247336fce75b7cf10cbde663a2d7cf6d0))
+* **deps:** bump the cargo-minor group in /src-tauri with 9 updates ([#85](https://github.com/Project-Colony/SAM-Colony-Edition/issues/85)) ([2d9296a](https://github.com/Project-Colony/SAM-Colony-Edition/commit/2d9296aab43854deba1361d693da6dc03d2744ee))
+* **deps:** bump the npm-minor group with 22 updates ([#83](https://github.com/Project-Colony/SAM-Colony-Edition/issues/83)) ([78fc2e8](https://github.com/Project-Colony/SAM-Colony-Edition/commit/78fc2e847677ea8872a47d4ecc62ee60acd61a11))
+* **deps:** bump windows-registry from 0.6.1 to 0.101.0 in /src-tauri ([#81](https://github.com/Project-Colony/SAM-Colony-Edition/issues/81)) ([3a05fff](https://github.com/Project-Colony/SAM-Colony-Edition/commit/3a05fff8e89f4d9014f170224a0d1a2a6aa75127))
+
 ## [0.8.6](https://github.com/Project-Colony/SAM-Colony-Edition/compare/v0.8.5...v0.8.6) (2026-12-25)
 
 
